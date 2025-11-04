@@ -12,7 +12,9 @@
     text-align: left;
     font-size: 18px;
     background: transparent;
-    
+    column-count: 2;
+    column-gap: 40px;
+
 
 }
 
@@ -20,7 +22,7 @@ body {
     font-family: Verdana, sans-serif;
     line-height: 1.6;
     background-color: transparent;
-    color: #333333;
+    color: #c52828;
     text-align: left;
     font-size: 18px;
 }
