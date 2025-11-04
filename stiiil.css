@@ -27,3 +27,12 @@ body {
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
 }
+.typer-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 4px solid #ee9e36f6;
+    border-radius: 12px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
+}
