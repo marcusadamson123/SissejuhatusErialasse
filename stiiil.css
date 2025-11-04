@@ -36,3 +36,23 @@ body {
     border-radius: 12px;
     box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
 }
+.autotabel {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0,95rem;
+}
+.autotabel td {
+    border: 1px solid hsl(0, 75%, 52%);
+    text-align: left;
+    padding: 8px;
+}
+
+.autotabel th {
+    background-color: hsl(0, 75%, 52%);
+    color: rgb(139, 170, 52);
+    font-size: larger;
+}
+.autotabel tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
