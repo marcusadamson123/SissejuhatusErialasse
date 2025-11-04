@@ -11,12 +11,15 @@
     background-color: #f0f0f0;
     text-align: left;
     font-size: 18px;
+    background: transparent;
+    
+
 }
 
 body {
     font-family: Verdana, sans-serif;
     line-height: 1.6;
-    background-color: #ffffff;
+    background-color: transparent;
     color: #333333;
     text-align: left;
     font-size: 18px;
@@ -40,7 +43,7 @@ body {
     width: 100%;
     border-collapse: collapse;
     margin: 20px 0;
-    font-size: 0,95rem;
+    font-size: 0.95rem;
 }
 .autotabel td {
     border: 1px solid hsl(0, 75%, 52%);
@@ -52,7 +55,23 @@ body {
     background-color: hsl(0, 75%, 52%);
     color: rgb(139, 170, 52);
     font-size: larger;
+    border: 1px solid hsl(0, 75%, 52%);
+    text-align: left;
+    padding: 8px;
+}
+.autotabel tbody tr:nth-child(odd) {
+    background-color: hsl(0, 10%, 90%);
 }
 .autotabel tbody tr:nth-child(even) {
-    background-color: #ffffff;
+    background-color: lch(87.51% 5.47 19.7);
+}   
+html {
+    background: url('https://th.bing.com/th/id/R.0c4c9c6c52cf9545d75ddede14c06045?rik=heem%2byp5xs9HpA&riu=http%3a%2f%2feskipaper.com%2fimages%2fcar-backgrounds-3.jpg&ehk=FdYzIG500lqnfuBFfOes2hLOmcIYWxyxliUtZRy09JE%3d&risl=&pid=ImgRaw&r=0') no-repeat center center fixed;
+}
+a {
+    color: rgb(216, 216, 233);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
 }
